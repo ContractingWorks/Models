@@ -4946,6 +4946,7 @@ DateTime?                                              IndexRateGroup.Ext_Out_La
 byte                                                   IndustryType.IndustryTypeId
 string?                                                IndustryType.IndustryTypeIdExternal
 string [MultilineText](100)                            IndustryType.Description
+bool?                                                  IndustryType.Inactive
 byte?                                                  IndustryType.IndustryTypeNumber
 bool                                                   IndustryType.Sys_Deactivated
 bool                                                   IndustryType.Sys_Historic
@@ -5993,6 +5994,7 @@ int?                                                   Product.Cost_ProjectAccou
 string? (2)                                            Product.CountryId
 long?                                                  Product.GTIN
 bool?                                                  Product.HasPicture
+bool?                                                  Product.Inactive
 int?                                                   Product.Income_ProjectAccountId
 byte                                                   Product.IndustryTypeId
 bool                                                   Product.InvoiceMergeProduct
@@ -8618,6 +8620,7 @@ string?                                                SupplierIndustryType.Supp
 string?                                                SupplierIndustryType.IndustryTypeIdExternal
 string?                                                SupplierIndustryType.SupplierIdExternal
 string? (50)                                           SupplierIndustryType.CustomerNumber
+bool?                                                  SupplierIndustryType.Inactive
 byte                                                   SupplierIndustryType.IndustryTypeId
 bool                                                   SupplierIndustryType.IsCustom
 bool                                                   SupplierIndustryType.IsDefaultForIndustryType
