@@ -5228,6 +5228,7 @@ string?                                                InvoiceLine.ProductSuppli
 string?                                                InvoiceLine.ProjectPeriodIdExternal
 string?                                                InvoiceLine.ServiceAgreementDetailIdExternal
 string?                                                InvoiceLine.StorageIdExternal
+string?                                                InvoiceLine.Sys_ProductUnitIdExternal
 string?                                                InvoiceLine.VATRateIdExternal
 string?                                                InvoiceLine.WageCodeReportCategoryIdExternal
 decimal?                                               InvoiceLine.BasisSumPercentInvoice
@@ -5273,6 +5274,7 @@ bool                                                   InvoiceLine.Sys_Deactivat
 bool                                                   InvoiceLine.Sys_Historic
 bool                                                   InvoiceLine.Sys_Incomplete
 int?                                                   InvoiceLine.Sys_InvoiceNumber
+short?                                                 InvoiceLine.Sys_ProductUnitId
 byte?                                                  InvoiceLine.Sys_ProjectAccountCategoryId
 int?                                                   InvoiceLine.Sys_ProjectPeriod
 bool                                                   InvoiceLine.UpdateAssignmentCost
@@ -5303,6 +5305,7 @@ DateTime?                                              InvoiceLine.Ext_Out_LastS
 --> ExternalSystemInvoiceLine[]                        InvoiceLine.ExternalSystemInvoiceLines
 --> InvoiceLineDimensionValue[]                        InvoiceLine.InvoiceLineDimensionValues
 int                                                    InvoiceLine_Session.InvoiceLineSessionId
+string?                                                InvoiceLine_Session.Sys_ProductUnitIdExternal
 decimal?                                               InvoiceLine_Session.Amount
 int?                                                   InvoiceLine_Session.AssignmentId
 decimal?                                               InvoiceLine_Session.BasisSumPercentInvoice
@@ -5336,6 +5339,7 @@ bool                                                   InvoiceLine_Session.Sys_D
 bool                                                   InvoiceLine_Session.Sys_Historic
 bool                                                   InvoiceLine_Session.Sys_Incomplete
 int?                                                   InvoiceLine_Session.Sys_ProductSupplierIndustryTypeId
+short?                                                 InvoiceLine_Session.Sys_ProductUnitId
 decimal?                                               InvoiceLine_Session.Sys_QuantityInvoice
 int?                                                   InvoiceLine_Session.Sys_StorageId
 decimal?                                               InvoiceLine_Session.Sys_SurchargePercentInvoice
