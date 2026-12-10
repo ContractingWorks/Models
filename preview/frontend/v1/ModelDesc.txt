@@ -8204,6 +8204,7 @@ int?                                                   Settings_Main.POS_Product
 bool                                                   Settings_Main.PreserveGridSettingsLocally
 int?                                                   Settings_Main.ProductId
 bool                                                   Settings_Main.ProductNote_CostPrice_Edit
+int?                                                   Settings_Main.ProgressAssessment_LastClosedYYYYPP
 byte?                                                  Settings_Main.ProjectPeriod_AutoCreateMonths
 int?                                                   Settings_Main.ProjectPeriod_LastClosedYYYYPP
 bool                                                   Settings_Main.Require2FAForAllUsers
@@ -8644,6 +8645,7 @@ bool                                                   SupplierIndustryType.Sys_
 bool                                                   SupplierIndustryType.Sys_Incomplete
 bool                                                   SupplierIndustryType.Sys_IsTemplateActivated
 bool                                                   SupplierIndustryType.Sys_IsTemplateRow
+long?                                                  SupplierIndustryType.Sys_LastProcessedPSIT
 bool                                                   SupplierIndustryType.UseOtherCurrency
 bool?                                                  SupplierIndustryType.Ext_Sys_Deactivated
 string?                                                SupplierIndustryType.Ext_ExternalId
