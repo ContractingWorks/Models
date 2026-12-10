@@ -7167,6 +7167,7 @@ bool                                                   ProgressAssessment.Sys_In
 decimal?                                               ProgressAssessment.Sys_InvoicedAmount
 decimal?                                               ProgressAssessment.Sys_InvoicedCoverage
 decimal?                                               ProgressAssessment.Sys_InvoicedGrossMargin
+bool                                                   ProgressAssessment.Sys_IsSnapshot
 string?                                                ProgressAssessment.Sys_ProjectAccountCategoryCostJSON
 decimal?                                               ProgressAssessment.Sys_Revenue
 decimal?                                               ProgressAssessment.Sys_RevenueEAC
