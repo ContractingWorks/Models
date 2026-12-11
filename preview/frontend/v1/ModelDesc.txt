@@ -8394,6 +8394,7 @@ string? [MultilineText](250)                           StockCountLine.Comment
 decimal?                                               StockCountLine.CostPrice
 DateTime?                                              StockCountLine.CountDoneUTC
 int?                                                   StockCountLine.EmployeeId
+string? (100)                                          StockCountLine.Location
 int?                                                   StockCountLine.ProductId
 decimal?                                               StockCountLine.Quantity
 decimal?                                               StockCountLine.QuantityOnStock
